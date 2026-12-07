@@ -5,8 +5,38 @@
     <link>https://it.beequation.com/blog/</link>
     <description>Novità, idee di matematica e nuove guide di Beequation.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 19 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://it.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Moltiplicazioni a due cifre a mente: metodi ed esercizi</title>
+      <link>https://it.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Come moltiplicare a mente due numeri di due cifre: quattro metodi, esempi svolti, errori da evitare e otto esercizi per adulti con soluzioni spiegate.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://it.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Rompicapi matematici per chi finisce prima: con soluzioni</title>
+      <link>https://it.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Sei rompicapi per chi finisce prima, dall'infanzia alla quinta primaria: carte da copiare, aiuti, approfondimenti e soluzioni spiegate per l'autocorrezione.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://it.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Schede di matematica accessibili gratis per la primaria</title>
+      <link>https://it.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Schede di matematica gratuite a caratteri grandi, a lettura facilitata, in braille e con figure tattili: come scegliere il formato, stamparlo o usare l'EPUB.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://it.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
     <item>
       <title>Calcolo mentale per adulti: come diventare più veloci</title>
       <link>https://it.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
